@@ -1,0 +1,87 @@
+<!-- Pricing -->
+<section id="pricing" class="section" aria-labelledby="pricing-title">
+  <h2 id="pricing-title" style="margin-top:0;">Pricing (Myrtle Creek, 97457)</h2>
+  <p>Baseline ranges for local, on-site hauling with an F-250 + 5x8 trailer. Quotes given on-site after scope.</p>
+  <table aria-label="Pricing table">
+    <thead><tr><th>Service</th><th>Typical Load</th><th>Estimated Price Range</th></tr></thead>
+    <tbody>
+      <tr><td>Property Removal: Flat Full Trailer</td><td>5.5–6 yd³</td><td>$450–$900</td></tr>
+      <tr><td>Partial Load (per yd³)</td><td>1 yd³ increments</td><td>$110–$180/yd³</td></tr>
+      <tr><td>Appliance Removal</td><td>Refrigerator/Washer/Dryer</td><td>$65–$180 per item</td></tr>
+      <tr><td>On-Site Battery/Starter/Alternator Service</td><td>—</td><td>$90–$170</td></tr>
+      <tr><td>On-Site Brake Service</td><td>—</td><td>$120–$350</td></tr>
+    </tbody>
+  </table>
+  <div class="cta-row" style="margin-top:12px;">
+    <a href="#quote" class="cta" aria-label="Get a Free Quote">Get a Free Quote</a>
+    <a href="#contact" class="secondary" aria-label="Contact Us">Contact Us</a>
+  </div>
+</section>
+
+<!-- Process -->
+<section id="process" class="section" aria-labelledby="process-title">
+  <h2 id="process-title" style="margin-top:0;">How Wroth It Works</h2>
+  <ol style="padding-left:20px;">
+    <li>Free on-site quote (scope with photos or quick walk-through)</li>
+    <li>We arrive with F-250 + 5x8 trailer and crew</li>
+    <li>Removal, cleanup, or on-site mechanic work completed</li>
+    <li>Eco-friendly disposal or recycling</li>
+    <li>Final check and straightforward invoice</li>
+  </ol>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="section" aria-labelledby="testimonials-title">
+  <h2 id="testimonials-title" style="margin-top:0;">What Customers Say</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr;">
+    <blockquote class="card" style="margin:0;">
+      <p>"Prompt, friendly, and worked around my schedule. Wroth It made an estate cleanout painless."</p>
+      <footer>- Jamie L., Myrtle Creek</footer>
+    </blockquote>
+    <blockquote class="card" style="margin:0;">
+      <p>"On-site mechanic service saved me a tow. Honest assessment and quick fix."</p>
+      <footer>- Chris K., nearby</footer>
+    </blockquote>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="section" aria-labelledby="faq-title">
+  <h2 id="faq-title" style="margin-top:0;">Frequently Asked Questions</h2>
+  <div class="grid" style="grid-template-columns:1fr 1fr;">
+    <div class="card">
+      <strong>Q: Do you serve Myrtle Creek?</strong>
+      <p>A: We focus on Myrtle Creek (97457) with flexible scheduling; regional expansion on request.</p>
+    </div>
+    <div class="card">
+      <strong>Q: Are you licensed/insured?</strong>
+      <p>A: Driver’s license verified; standard truck insurance in place for operation.</p>
+    </div>
+    <div class="card">
+      <strong>Q: Do you provide written estimates?</strong>
+      <p>A: Yes—quotes are provided on-site with clear terms before work begins.</p>
+    </div>
+    <div class="card">
+      <strong>Q: How do you handle hazardous materials?</strong>
+      <p>A: We handle common items; some materials may require special handling with added fees.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Contact / Quote -->
+<section id="contact" class="section" aria-labelledby="contact-title">
+  <h2 id="contact-title" style="margin-top:0;">Request a Free Quote</h2>
+  <form id="quote" action="#" method="post" style="max-width:700px;">
+    <div style="display:flex; gap:12px; flex-wrap:wrap;">
+      <input type="text" name="name" value="Gregroy Rookstool" placeholder="Your name" required style="flex:1 1 200px; padding:12px; border-radius:6px; border:1px solid #ddd;" />
+      <input type="tel" name="phone" value="541-232-2944" placeholder="Phone" required style="flex:1 1 200px; padding:12px; border-radius:6px; border:1px solid #ddd;" />
+      <input type="email" name="email" placeholder="Email" required style="flex:2 1 340px; padding:12px; border-radius:6px; border:1px solid #ddd;" />
+    </div>
+    <textarea name="details" placeholder="Brief description (items to remove or vehicle issue)" rows="4" style="width:100%; margin-top:12px; padding:12px; border-radius:6px; border:1px solid #ddd;"></textarea>
+    <div style="margin-top:10px;">
+      <label><input type="checkbox" name="consent" required> I agree to the terms and privacy policy.</label>
+    </div>
+    <button type="submit" style="margin-top:12px; padding:12px 18px; background:var(--primary); color:#000; border:none; border-radius:6px; font-weight:700;">Submit Request</button>
+  </form>
+  <p id="thankyou" style="display:none; margin-top:12px; color:#2f855a;">Thanks! We’ll reach out with a quote shortly.</p>
+</section>
